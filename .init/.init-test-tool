@@ -1,0 +1,4 @@
+{
+    "command": "pytest",
+    "working_directory": "/home/kavia/workspace/code-generation/mcp-deployment-management-system-53182-53202/mcp_backend_server"
+}
